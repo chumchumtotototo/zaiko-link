@@ -1,15 +1,86 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>詳細はこちらから</title>
-<style>
-  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #fff; font-family: sans-serif; }
-  a { display: inline-block; padding: 16px 32px; background: #FF6B9D; color: #fff; text-decoration: none; border-radius: 8px; font-size: 18px; font-weight: bold; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>詳細ページ</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <style>
+        /* 元のサイトのCSSがGitHub Pagesにないため、ボタン等の見た目を再現 */
+        body {
+            background-color: #ffffff;
+            color: #333;
+        }
+        .detail-back {
+            display: inline-block;
+            background-color: #333; /* ボタンの背景色（必要に応じて変更） */
+            color: #fff;            /* 文字色 */
+            text-decoration: none;
+            border-radius: 50px;    /* 丸み */
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+        .detail-back:hover {
+            opacity: 0.8;
+            color: #fff;
+        }
+        .rainbow-circle img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .book-body {
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+    </style>
 </head>
 <body>
-<a href="https://zaiko.io/buy/unlock">詳細はこちらから</a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+
+    <div class="container py-5" style="max-width: 720px;">
+        <!-- 投稿者アイコン・名前 -->
+        <div class="d-flex justify-content-center my-4">
+            <div class="d-flex align-items-center flex-column justify-content-center">
+                <div class="rainbow-circle mb-2">
+                    <img src="https://api.live-yell.com/media/profiles/52366721/af286a13-fd8c-42c3-b103-a4885e90cb30.jpg" alt="ChumToto【Official】">
+                </div>
+                <div class="text-nowrap fw-bold">
+                    ChumToto【Official】
+                </div>
+            </div>
+        </div>
+
+        <!-- メイン画像 -->
+        <div class="text-center mb-4">
+            <img class="img-fluid rounded" src="https://api.live-yell.com/media/books/30930/458172e9-5f64-4241-8d77-ea31d1101214.jpg" width="1365" height="1365" alt="">
+        </div>
+
+        <!-- 本文 -->
+        <div class="book-body mx-auto px-2">
+            【特典付きチケット申し込みページ】<br><br>
+            .𖥔 ݁ ˖🤍お知らせ🤍.𖥔 ݁ ˖<br>
+            #宮原梓 生誕ライブ開催決定🎂ฅ^&gt;⩊&lt;^ ฅ<br><br>
+            FC先行抽選受付スタートꉂꉂ📣<br>
+            ⏳3/23(火)開場18:15/開演19:00<br>
+            🎪SPACE ODD<br>
+            ・特典付きチケット ¥5,000<br>
+            [特典内容]優先入場/【限定】アクリルヘアピン<br>
+            ・一般チケット ¥3,000<br><br>
+            🎟FC先行受付【12/19(土)23:59迄】<br>
+            特典付きチケットのお申し込みはこちらから！<br>
+            ※一般チケットはURLが異なりますので別投稿よりお申し込みお願いいたします。
+        </div>
+
+        <div class="text-end text-muted small mt-3">2026-12-12 18:56:43</div>
+
+        <!-- 複製したボタンエリア -->
+        <div class="mb-4 mt-5 d-flex justify-content-center gap-3 flex-wrap">
+            <a class="detail-back px-4 py-2" href="https://zaiko.io/buy/unlock">詳細はこちらから</a>
+            <a class="detail-back px-4 py-2" href="https://zaiko.io/buy/unlock">詳細はこちらから</a>
+        </div>
+    </div>
 </body>
 </html>
